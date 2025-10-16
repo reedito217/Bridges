@@ -1,0 +1,47 @@
+name: TheBridges
+main: com.reedlewis.bridges.BridgesPlugin
+version: 0.1.0
+api-version: '1.21'
+description: A Paper plugin that recreates Mineplex Bridges with Skylands, lobby, kits, and animated bridges.
+authors: [ "reedlewis" ]
+
+commands:
+  bridges:
+    description: Bridges root command (teams, kits, lobby, start/stop, test tools)
+    usage: |
+      /bridges <subcommand>
+      Examples:
+        /bridges lobby
+        /bridges start
+        /bridges stop
+        /bridges skyland forcestart
+    aliases: [ "thebridges", "tb" ]
+    permission: bridges.use
+
+permissions:
+  # General players can use the base command and play
+  bridges.use:
+    default: true
+
+  # Keep your original nodes for compatibility
+  bridges.play:
+    default: true
+
+  # Admin-only actions (start/stop, settings UI, test mode, etc.)
+  bridges.admin:
+    default: op
+    children:
+      bridges.admin.start: true
+      bridges.admin.stop: true
+      bridges.admin.settings: true
+      bridges.admin.test: true
+
+  # Optional granular nodes (only used if you check them in code)
+  bridges.admin.start:
+    default: op
+  bridges.admin.stop:
+    default: op
+  bridges.admin.settings:
+    default: op
+  bridges.admin.test:
+    default: op

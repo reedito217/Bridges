@@ -1,0 +1,53 @@
+lobby:
+  world: bridges_lobby
+  autoSendOnJoin: false
+  protect: true
+  parkour: true
+
+game:
+  prepSeconds: 600
+  freezeSeconds: 10
+  pvpAlwaysOn: true
+  friendlyFire: false
+  allowEarlyBuildOverVoid: false
+  midNoEntryRadius: 12
+  spectatorYOffset: 25
+  multipleLives: false
+  keepInvFirstDeath: false
+
+map:
+  templateFolder: plugins/TheBridges/maps/Skylands
+  runtimePrefix: BridgesMatch
+
+animals:
+  perIslandCap: 9
+  spawnPerMinute: 3
+  types: [COW, PIG, CHICKEN, SHEEP]
+
+ores:
+  allow: [COAL, IRON, GOLD, DIAMOND]
+
+bridges:
+  main:
+    width: 6
+    floor: OAK_SLAB
+    rail: OAK_FENCE
+    trimLog: OAK_LOG
+    stepMillis: 1000
+  mini:
+    width: 1
+    floor: OAK_PLANKS
+    stepMillis: 1000
+
+scoreboardTitle: "THE BRIDGES"
+titles:
+  onMapLoad: "The Bridges"
+  onWinFormat: "%player% has won!"
+sounds:
+  drop: ENTITY_WITHER_DEATH
+  archerCharge: BLOCK_NOTE_BLOCK_HAT
+  minerTink: BLOCK_NOTE_BLOCK_IRON_XYLOPHONE
+
+messages:
+  teamJoin: "You've joined &l%teamColor% TEAM"
+  kitChoose: "You've chosen &a&l%kit% KIT"

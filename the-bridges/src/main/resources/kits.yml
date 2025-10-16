@@ -1,0 +1,7 @@
+Apple: {appleEverySeconds: 10, goldenAppleAfterDropSeconds: 60}
+Berserker: {maxCharges: 8, hitsPerCharge: 2}
+Archer: {quickShotCooldownTicks: 30, barrageMax: 5}
+Miner: {scanRange: 12, cooldownSeconds: 20}
+Bomber: {tntEverySeconds: 30, maxTnt: 2, preBridgesBlockDamage: true, preBridgesOnlySelfHurt: true}
+Destructor: {chargeEverySeconds: 40, maxCharges: 2, radius: 4, depth: 3, poisonSeconds: 5}
+Brawler: {ironSkinFlatDamage: 0.75, mammothTakenKB: 0.9, mammothGivenKB: 1.1}
